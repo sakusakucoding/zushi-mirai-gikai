@@ -174,6 +174,7 @@ export type Database = {
           focus_points: string | null
           house: Database["public"]["Enums"]["house_enum"]
           id: string
+          is_published: boolean
           reason: string | null
           reference_url: string | null
           stance: Database["public"]["Enums"]["supplementary_resolution_stance"]
@@ -186,6 +187,7 @@ export type Database = {
           focus_points?: string | null
           house: Database["public"]["Enums"]["house_enum"]
           id?: string
+          is_published?: boolean
           reason?: string | null
           reference_url?: string | null
           stance: Database["public"]["Enums"]["supplementary_resolution_stance"]
@@ -198,6 +200,7 @@ export type Database = {
           focus_points?: string | null
           house?: Database["public"]["Enums"]["house_enum"]
           id?: string
+          is_published?: boolean
           reason?: string | null
           reference_url?: string | null
           stance?: Database["public"]["Enums"]["supplementary_resolution_stance"]
@@ -251,6 +254,7 @@ export type Database = {
       bills: {
         Row: {
           article_kind: Database["public"]["Enums"]["bill_article_kind"]
+          common_name: string | null
           created_at: string
           diet_session_id: string | null
           first_published_at: string | null
@@ -277,6 +281,7 @@ export type Database = {
         }
         Insert: {
           article_kind?: Database["public"]["Enums"]["bill_article_kind"]
+          common_name?: string | null
           created_at?: string
           diet_session_id?: string | null
           first_published_at?: string | null
@@ -303,6 +308,7 @@ export type Database = {
         }
         Update: {
           article_kind?: Database["public"]["Enums"]["bill_article_kind"]
+          common_name?: string | null
           created_at?: string
           diet_session_id?: string | null
           first_published_at?: string | null

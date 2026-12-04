@@ -47,6 +47,7 @@ const baseBill: BillWithContent = {
   publish_status: "published",
   shugiin_url: null,
   slug: null,
+  common_name: null,
   status_note: null,
   status_order: 3,
   publish_status_order: 2,
