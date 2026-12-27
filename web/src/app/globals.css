@@ -60,8 +60,8 @@
   /* Text */
   --color-mirai-text: #1f2937;
   --color-mirai-text-secondary: #404040;
-  --color-mirai-text-muted: #8e8e93;
-  --color-mirai-text-placeholder: #aeaeb2;
+  --color-mirai-text-muted: #6b6b70;
+  --color-mirai-text-placeholder: #6e6e73;
   --color-mirai-text-note: #4c4c4c;
   --color-mirai-text-subtle: #666666;
   --color-mirai-text-close: #9f9b9b;
@@ -356,5 +356,14 @@ button {
 
   &::-webkit-scrollbar {
     display: none; /* Chrome/Safari */
+  }
+}
+
+/* 画面の拡大（ピンチ）を止めない代わりに、iPhone で入力欄を押したときの自動拡大を防ぐ（16px 未満だと拡大される） */
+@supports (-webkit-touch-callout: none) {
+  input,
+  select,
+  textarea {
+    font-size: 16px;
   }
 }
