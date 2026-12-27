@@ -121,11 +121,11 @@
   --color-topic-info-bg: #e5eff6;
   --color-topic-chip-bg: #f1f1f1;
   --color-topic-count: #6b7775;
-  --color-topic-label: #909090;
+  --color-topic-label: #6b6b70;
   --color-topic-affected: #c8642a;
   --color-topic-industry: #2563a8;
   --color-topic-expert: #0d5a8c;
-  --color-topic-citizen: #909090;
+  --color-topic-citizen: #6b6b70;
 
   /* 引用文の明朝体（Noto Serif JP） */
   --font-mirai-serif: var(--font-noto-serif-jp);
@@ -145,7 +145,7 @@
   --secondary: oklch(0.97 0 0);
   --secondary-foreground: oklch(0.205 0 0);
   --muted: oklch(0.97 0 0);
-  --muted-foreground: oklch(0.656 0 0);
+  --muted-foreground: #6b6b70;
   --accent: oklch(0.97 0 0);
   --accent-foreground: oklch(0.205 0 0);
   --destructive: oklch(0.577 0.245 27.325);
